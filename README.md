@@ -74,13 +74,20 @@ Python installations still require a supported graphical desktop environment for
 
 ---
 
-# What's New In 1.7.10
+# What's New In 1.7.11
+
+- Updated bundled yt-dlp to **2026.11.23**. YouTube changes broke the 2026.10.26 build: every download failed with "Requested audio format is not available" in all formats, signed in or not (#99, #102).
+
+<details>
+<summary>What's New In 1.7.10</summary>
 
 - Updated bundled yt-dlp to **2026.10.26** for current YouTube compatibility.
 - Automatically retry a signed-in media download once without cookies when YouTube returns HTTP 403. Saved account settings remain enabled; the fallback may not provide Premium formats.
 - Display recovery progress in Download Activity and the download log without an extra popup.
 - Distinguish rate limits, media access denial, bot verification, account restrictions, and player-challenge failures with actionable errors. A plain HTTP 403 no longer triggers generic throttling mode.
 - Preserve age/login restrictions and report the actual error if the public retry also fails. Large-batch pacing is now described as a precaution rather than a detected rate limit.
+
+</details>
 
 <details>
 <summary>What's New In 1.7.9</summary>
